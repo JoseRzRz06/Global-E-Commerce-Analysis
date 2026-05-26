@@ -5,6 +5,7 @@
 Análisis completo de 2,000 transacciones de e-commerce global (enero 2023 - diciembre 2025) a través de 20 países. El proyecto demuestra habilidades avanzadas en **SQL, normalización de bases de datos y análisis de negocio**.
 
 ### Objetivos Alcanzados
+
 - ✅ Normalización de datos desnormalizados (2,000 registros → 3 tablas relacionadas)
 - ✅ Creación de 5 análisis complejos con JOINs y agregaciones
 - ✅ Generación de insights de negocio accionables
@@ -31,6 +32,7 @@ Global-E-Commerce-Analysis/
 ### Tablas Creadas
 
 **1. CUSTOMERS (1,534 clientes únicos)**
+
 ```sql
 - customer_id (PK)
 - customer_name
@@ -38,6 +40,7 @@ Global-E-Commerce-Analysis/
 ```
 
 **2. PRODUCTS (40 productos únicos)**
+
 ```sql
 - product_id (PK)
 - product_name
@@ -46,6 +49,7 @@ Global-E-Commerce-Analysis/
 ```
 
 **3. ORDERS (2,000 transacciones)**
+
 ```sql
 - order_number (PK)
 - order_id
@@ -67,9 +71,11 @@ Global-E-Commerce-Analysis/
 ## 🔍 Análisis Realizados
 
 ### Query 1: Top 5 Productos Más Rentables
+
 **Propósito:** Identificar los SKUs que generan mayor ganancia
 
 **Resultado Principal:**
+
 - Standing Desk Converter: $22,560.56 ganancia (93 ventas)
 - Mesh Back Task Chair: $20,055.44 ganancia (93 ventas)
 - Ergonomic Office Chair: $19,981.98 ganancia (59 ventas)
@@ -79,9 +85,11 @@ Global-E-Commerce-Analysis/
 ---
 
 ### Query 2: Top 10 Clientes por Ingresos
+
 **Propósito:** Segmentar clientes por valor de compra
 
 **Resultado Principal:**
+
 - Priya Jackson (Consumer): $3,836.46 en ingresos, 2 compras
 - Hanna Jones (Corporate): $3,813.98 en ingresos, 1 compra
 - Sarah Chen (Consumer): $3,184.56 en ingresos, 2 compras
@@ -91,9 +99,11 @@ Global-E-Commerce-Analysis/
 ---
 
 ### Query 3: Análisis de Ventas por País (Top 10)
+
 **Propósito:** Identificar mercados geográficos más rentables
 
 **Resultado Principal:**
+
 - México: $15,949.44 ganancia (margen 33.78%)
 - Canadá: $15,320.95 ganancia (margen 33.80%)
 - Estados Unidos: $13,979.70 ganancia (margen 33.82%)
@@ -103,6 +113,7 @@ Global-E-Commerce-Analysis/
 ---
 
 ### Query 4: Rentabilidad por Categoría de Producto
+
 **Propósito:** Identificar categorías con mejor desempeño
 
 **Resultado Principal:**
@@ -118,9 +129,11 @@ Global-E-Commerce-Analysis/
 ---
 
 ### Query 5: Tendencia de Ventas Mensual
+
 **Propósito:** Identificar patrones estacionales
 
 **Resultado Principal:**
+
 - Octubre 2025: $5,580.52 ganancia (mejor mes)
 - Agosto 2025: $3,822.11 ganancia (peor mes)
 - Promedio anual: ~$4,600 ganancia/mes
@@ -157,6 +170,7 @@ Global-E-Commerce-Analysis/
 ## 📈 Cómo Usar Este Proyecto
 
 ### Requisitos
+
 - PostgreSQL 12+
 - pgAdmin 4 o cualquier cliente SQL
 - El archivo CSV: `global_ecommerce_sales.csv`
@@ -164,22 +178,26 @@ Global-E-Commerce-Analysis/
 ### Pasos de Implementación
 
 1. **Crear la base de datos:**
+
 ```sql
 CREATE DATABASE global_ecommerce;
 ```
 
 2. **Ejecutar script de creación de tablas:**
+
 ```bash
 psql -U postgres -d global_ecommerce -f database_schema.sql
 ```
 
 3. **Importar datos:**
+
 ```bash
 # Usar el script Python incluido o importar manualmente en pgAdmin
 python cargar_datos.py
 ```
 
 4. **Ejecutar queries de análisis:**
+
 ```bash
 psql -U postgres -d global_ecommerce -f queries.sql
 ```
@@ -188,16 +206,16 @@ psql -U postgres -d global_ecommerce -f queries.sql
 
 ## 📊 Métricas Clave del Proyecto
 
-| Métrica | Valor |
-|---------|-------|
-| Total de Transacciones | 2,000 |
-| Clientes Únicos | 1,534 |
-| Productos Únicos | 40 |
-| Categorías | 4 |
-| Países | 20 |
-| Ingresos Totales | $484,274.68 |
-| Ganancia Total | $169,800.27 |
-| Margen Promedio | 35.07% |
+| Métrica                | Valor       |
+| ---------------------- | ----------- |
+| Total de Transacciones | 2,000       |
+| Clientes Únicos        | 1,534       |
+| Productos Únicos       | 40          |
+| Categorías             | 4           |
+| Países                 | 20          |
+| Ingresos Totales       | $484,274.68 |
+| Ganancia Total         | $169,800.27 |
+| Margen Promedio        | 35.07%      |
 
 ---
 
@@ -219,9 +237,10 @@ psql -U postgres -d global_ecommerce -f queries.sql
 **Objetivo:** Transición a rol de Analista de Datos
 
 ### Cómo Contactarme
-- LinkedIn: [Tu perfil]
-- Email: [Tu email]
-- GitHub: [Tu usuario]
+
+- LinkedIn: https://www.linkedin.com/in/joserzrz06
+- Email: jrruizr06@gmail.com
+- GitHub: https://github.com/JoseRzRz06
 
 ---
 
